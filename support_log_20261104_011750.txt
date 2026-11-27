@@ -1,0 +1,46 @@
+CUSTOMER SUPPORT LOG
+============================================================
+
+USER QUERY
+------------------------------
+I am looking for some information about unicorn
+
+is it a server for PYTHON supported APIs???!!!
+
+
+ASSISTANT ANSWER
+------------------------------
+Unicorn is a lightweight, high-performance web server primarily designed to serve Ruby on Rails applications. It is not specifically a server for Python-supported APIs.
+
+For Python applications, especially those using web frameworks like Flask, Django, or FastAPI, common servers include:
+
+- **Gunicorn** (Green Unicorn): A Python WSGI HTTP server widely used to serve Python web applications. It is designed for UNIX and is compatible with many Python web frameworks. This is probably what you are referring to if you were thinking about a "unicorn" server for Python.
+
+- **Uvicorn**: An ASGI server for Python used to serve asynchronous frameworks like FastAPI and Starlette.
+
+In summary:
+
+- **Unicorn** (without the "G") is a Ruby web server.
+
+- **Gunicorn** (Green Unicorn) is a popular Python server for running Python WSGI applications.
+
+So, if you are looking for a server for Python-supported APIs, you want to use **Gunicorn** rather than Unicorn.
+
+WEB SEARCH ANSWER
+------------------------------
+Unicorn is a lightweight, high-performance web server originally designed to serve Ruby on Rails applications. It is not a server for Python-supported APIs.
+
+For Python applications, there are different servers commonly used:
+
+- Gunicorn (Green Unicorn) is a popular Python WSGI HTTP server widely used for Python web applications built with frameworks like Flask or Django. It is designed specifically for Python.
+
+- Uvicorn is an ASGI server for Python, often used with asynchronous Python web frameworks such as FastAPI and Starlette.
+
+To clarify:
+
+- Unicorn (without the "G") is a Ruby web server, not a Python server.
+
+- Gunicorn (Green Unicorn) is the Python server you likely mean for serving Python APIs.
+
+Therefore, if you want a server for Python-supported APIs, you should use Gunicorn or Uvicorn rather than Unicorn.
+
